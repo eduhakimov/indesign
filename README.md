@@ -2,7 +2,7 @@
 
 Adobe InDesign: noldan professional darajagacha – interaktiv darslik
 
-**Ochish:** https://eduhakimov.github.io/indesign/
+**Ochish:** https://eduhakimov.uz/indesign/
 
 O'rnatish talab qilinmaydi: brauzerda ishlaydi.
 

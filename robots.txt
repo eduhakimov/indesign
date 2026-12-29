@@ -1,3 +1,3 @@
 User-agent: *
 Allow: /
-Sitemap: https://eduhakimov.github.io/indesign/sitemap.xml
+Sitemap: https://eduhakimov.uz/indesign/sitemap.xml
